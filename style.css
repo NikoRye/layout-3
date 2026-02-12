@@ -1,0 +1,23 @@
+img {
+  width: 100%;
+}
+
+@media (min-width: 1000px) {
+  .grid_3col_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .grid_col3_1-1-1 > div {
+    display: flex;
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+  }
+  .column > :last-child {
+    margin-top: auto;
+  }
+}
